@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treekey | Unlock Your Business Potential</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <style>
+        :root {
+            --brand-primary: #a54a2a;
+            /* Terracotta from your logo */
+            --brand-bg: #f5f2ed;
+            /* Beige from your logo */
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--brand-bg);
+            color: #333;
+            transition: all 0.3s ease;
+        }
+
+        h1,
+        h2,
+        .brand-font {
+            font-family: 'DM+Serif+Display', serif;
+        }
+
+        .btn-primary {
+            background-color: var(--brand-primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #8c3d22;
+        }
+
+        .text-brand {
+            color: var(--brand-primary);
+        }
+
+        /* Focus Mode Styles */
+        .focus-active .distraction {
+            display: none !important;
+        }
+
+        .focus-active .main-container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        /* Smooth Fade */
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="bg-white shadow-md sticky top-0 z-50 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="logo.jpg" alt="Logo" class="h-12 w-auto"> <!-- Changed to .jpg -->
+                <span class="ml-3 text-2xl font-black text-[#a54a2a]">TREEKEY</span>
+            </div>
+            <div class="flex items-center space-x-8">
+                <a href="login.html" class="text-gray-600 font-bold hover:text-[#a54a2a]">Log In</a>
+                <a href="signup.html" class="bg-[#a54a2a] text-white px-6 py-2.5 rounded-xl font-bold shadow-lg">Get
+                    Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Exploring SECTION -->
+    <header class="py-20 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center text-left">
+            <div>
+                <h1 class="text-6xl font-bold mb-6 leading-tight text-gray-900">Unlock the <span
+                        class="text-[#a54a2a]">Key</span> to Your Startup.</h1>
+                <p class="text-xl text-gray-600 mb-10 leading-relaxed">Stop getting distracted. Use our AI-driven
+                    platform to guide your idea from execution to a professional pitch.</p>
+                <a href="login.html"
+                    class="bg-[#a54a2a] text-white px-10 py-5 rounded-xl text-xl font-bold shadow-2xl inline-block hover:scale-105 transition">
+                    Start Growing Your Seed Now
+                </a>
+            </div>
+            <img src="illustration.jpg" alt="Entrepreneur" class="rounded-3xl shadow-2xl">
+        </div>
+    </header>
+
+    <!-- THE WORKFLOW  -->
+    <section id="workflow" class="py-24 bg-white px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-4">The Workflow of Success</h2>
+            <p class="text-gray-500 mb-16 max-w-2xl mx-auto">Our guided journey is designed to remove distractions and
+                focus your energy on what matters.</p>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="p-8 rounded-3xl border border-gray-100 hover:border-brand/30 transition bg-white shadow-sm">
+                    <div class="bg-orange-50 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="user-check" class="text-brand"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">1. Verify Background</h3>
+                    <p class="text-gray-500">Create an account and input your unique qualifications and skills.</p>
+                </div>
+
+                <div class="p-8 rounded-3xl border border-gray-100 hover:border-brand/30 transition bg-white shadow-sm">
+                    <div class="bg-orange-50 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="layout-dashboard" class="text-brand"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">2. Smart Roadmap</h3>
+                    <p class="text-gray-500">Receive a personalized dashboard with materials, scores, and growth steps.
+                    </p>
+                </div>
+
+                <div class="p-8 rounded-3xl border border-gray-100 hover:border-brand/30 transition bg-white shadow-sm">
+                    <div class="bg-orange-50 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="presentation" class="text-brand"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">3. Final Pitch</h3>
+                    <p class="text-gray-500">Export your business idea and pitch as a professional, investment-ready
+                        document.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pitch Scoring -->
+    <section class="py-20 distraction">
+        <div class="max-w-4xl mx-auto bg-brand-primary p-12 rounded-[3rem] text-white text-center shadow-2xl"
+            style="background-color: var(--brand-primary);">
+            <h2 class="text-4xl font-bold mb-6">Is your seed ready to plant?</h2>
+            <p class="mb-8 opacity-80">Enter your business idea below for a quick 'Innovation Score'.</p>
+            <div class="flex flex-col md:flex-row gap-4">
+                <input type="text" placeholder="Explain your idea..."
+                    class="flex-1 p-4 rounded-xl text-gray-900 outline-none">
+                <button class="bg-white text-brand px-8 py-4 rounded-xl font-bold hover:bg-gray-100 transition">Test My
+                    Idea</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-16 px-6 bg-white distraction border-t">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-3 mb-8 md:mb-0">
+                <img src="logo.jpg" alt="Treekey Logo" class="h-10 opacity-70">
+                <span class="text-xl font-bold text-gray-400">TREEKEY</span>
+            </div>
+            <div class="flex space-x-12 text-sm font-bold text-gray-500 uppercase tracking-widest">
+                <a href="#" class="hover:text-brand">Privacy</a>
+                <a href="#" class="hover:text-brand">Data Control</a>
+                <a href="#" class="hover:text-brand">About</a>
+            </div>
+        </div>
+        <p class="text-center mt-12 text-gray-300 text-xs tracking-widest">© 2024 TREEKEY DIGITAL MENTORING PLATFORM</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        function toggleFocusMode() {
+            const body = document.body;
+            const btn = document.getElementById('focusBtn');
+            const dot = document.getElementById('focusDot');
+
+            body.classList.toggle('focus-active');
+
+            if (body.classList.contains('focus-active')) {
+                btn.style.backgroundColor = '#a54a2a';
+                dot.style.transform = 'translateX(20px)';
+            } else {
+                btn.style.backgroundColor = '#d1d5db';
+                dot.style.transform = 'translateX(0px)';
+            }
+        }
+    </script>
+</body>
+
+</html>
